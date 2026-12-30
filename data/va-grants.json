@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "1.0.0",
+  "license": "CC-BY-4.0",
+  "source": "https://homeelevatordb.com/va-hisa-grant/",
+  "methodology": "https://homeelevatordb.com/methodology/",
+  "lastReviewed": "December 2026",
+  "verificationStatus": "Federal Statute Verified",
+  "nonGovernmentDisclaimer": "Independent residential accessibility cost and policy database. Not affiliated with the U.S. Department of Veterans Affairs (VA), Medicaid, or any federal or state government agency, and not an official grant application portal.",
+  "programs": {
+    "HISA": {
+      "name": "Home Improvements and Structural Alterations (HISA) Grant",
+      "administeringOffice": "VA Prosthetic and Sensory Aids Service (PSAS)",
+      "statutoryCitation": "38 CFR 17.3100-17.3130",
+      "officialForm": "VA Form 10-0103",
+      "officialUrl": "https://www.va.gov/housing-assistance/disability-housing-grants/",
+      "psasInfoUrl": "https://www.prosthetics.va.gov/psas/HISA2.asp",
+      "capType": "lifetime",
+      "capsUsd": {
+        "serviceConnectedOrSingle50Plus": 6800,
+        "nonServiceConnected": 2000
+      },
+      "singleRatingThresholdPct": 50,
+      "singleRatingNonStackingNote": "To qualify for the $6,800 lifetime tier for a non-service-connected condition, the veteran must have a single separate service-connected disability rated 50% or higher; multiple smaller ratings cannot be combined to reach 50%.",
+      "priorApprovalRequired": true,
+      "vaHealthcareEnrollmentRequired": true,
+      "vaPhysicianPrescriptionRequired": true,
+      "landlordConsentRequiredIfRenting": true,
+      "coverageByDevice": {
+        "wheelchair_ramp": {
+          "covered": true,
+          "note": "Permanent structural entrance/exit ramps prescribed by a VA physician are eligible."
+        },
+        "roll_in_shower": {
+          "covered": true,
+          "note": "Roll-in showers, widened doorways, and medically necessary bathroom accessibility alterations are eligible."
+        },
+        "stair_lift": {
+          "covered": false,
+          "alternativeProgram": "PSAS_DME",
+          "note": "Stair glides / stair lifts are explicitly excluded from HISA structural grants. Veterans enrolled in VA health care should consult their local VA Prosthetic and Sensory Aids Service (PSAS) regarding durable medical equipment coverage or evaluate SAH/SHA if eligible."
+        },
+        "vertical_platform_lift": {
+          "covered": false,
+          "alternativeProgram": "PSAS_DME_OR_SAH_SHA",
+          "note": "Porch lifts and vertical platform lifts are generally excluded from HISA and evaluated via VA Prosthetics (PSAS) or SAH/SHA grants."
+        },
+        "home_elevator": {
+          "covered": false,
+          "alternativeProgram": "SAH_OR_SHA",
+          "note": "Residential elevators fall outside HISA structural alteration limits and are evaluated under Specially Adapted Housing (SAH) or Special Home Adaptation (SHA) grants."
+        }
+      },
+      "canStackWith": [
+        "SAH",
+        "SHA"
+      ],
+      "stackingNote": "HISA is a VA health care benefit and may be used alongside SAH or SHA when covering distinct, non-duplicative qualifying scopes of work."
+    },
+    "SAH": {
+      "name": "Specially Adapted Housing (SAH) Grant",
+      "administeringOffice": "VA Loan Guaranty Service (SAH Program)",
+      "statutoryCitation": "38 U.S.C. 2101(a)",
+      "officialForm": "VA Form 26-4555",
+      "officialUrl": "https://www.va.gov/housing-assistance/disability-housing-grants/",
+      "capType": "statutory_indexed_multi_use",
+      "maxUses": 6,
+      "capsUsd": {
+        "FY2026": 126526,
+        "FY2027": 133042
+      },
+      "currentFiscalYear": "FY2027",
+      "currentFiscalYearEffective": "2026-10-01",
+      "priorApprovalRequired": true,
+      "qualifyingCriteriaSummary": "Severe qualifying service-connected disabilities (such as loss or loss of use of both legs, certain severe burns, blindness in both eyes with light perception only plus loss of leg, or specific severe respiratory/lower extremity injuries).",
+      "coverageByDevice": {
+        "wheelchair_ramp": {
+          "covered": true,
+          "note": "Eligible as part of approved adapted housing construction or remodeling."
+        },
+        "roll_in_shower": {
+          "covered": true,
+          "note": "Eligible as part of approved adapted housing plan."
+        },
+        "stair_lift": {
+          "covered": true,
+          "note": "May be incorporated in an approved adapted home plan when medically appropriate."
+        },
+        "vertical_platform_lift": {
+          "covered": true,
+          "note": "Eligible within approved SAH architectural scope."
+        },
+        "home_elevator": {
+          "covered": true,
+          "note": "Residential elevators and major structural accessibility shafts can be funded within the SAH statutory ceiling."
+        }
+      }
+    },
+    "SHA": {
+      "name": "Special Home Adaptation (SHA) Grant",
+      "administeringOffice": "VA Loan Guaranty Service (SAH/SHA Program)",
+      "statutoryCitation": "38 U.S.C. 2101(b)",
+      "officialForm": "VA Form 26-4555",
+      "officialUrl": "https://www.va.gov/housing-assistance/disability-housing-grants/",
+      "capType": "statutory_indexed_multi_use",
+      "maxUses": 6,
+      "capsUsd": {
+        "FY2026": 25349,
+        "FY2027": 26654
+      },
+      "currentFiscalYear": "FY2027",
+      "currentFiscalYearEffective": "2026-10-01",
+      "priorApprovalRequired": true,
+      "qualifyingCriteriaSummary": "Qualifying service-connected disabilities including blindness in both eyes (20/200 visual acuity or less), anatomical loss or loss of use of both hands, certain severe burn injuries, or specific severe respiratory injuries.",
+      "coverageByDevice": {
+        "wheelchair_ramp": {
+          "covered": true,
+          "note": "Eligible adaptation for an existing home owned by the veteran or a family member."
+        },
+        "roll_in_shower": {
+          "covered": true,
+          "note": "Eligible bathroom adaptation."
+        },
+        "stair_lift": {
+          "covered": true,
+          "note": "Eligible adaptation subject to VA SHA plan review."
+        },
+        "vertical_platform_lift": {
+          "covered": true,
+          "note": "Eligible subject to VA SHA plan review and cap."
+        },
+        "home_elevator": {
+          "covered": true,
+          "note": "Partial funding possible toward residential lift adaptations up to the SHA statutory maximum."
+        }
+      }
+    },
+    "PSAS_DME": {
+      "name": "VA Prosthetic and Sensory Aids Service (PSAS) \u2014 Medical Equipment Pathway",
+      "administeringOffice": "Local VA Medical Center PSAS",
+      "statutoryCitation": "38 CFR 17.3200-17.3250",
+      "officialForm": "VA Clinician Consult / Prosthetic Prescription",
+      "officialUrl": "https://www.prosthetics.va.gov/",
+      "capType": "clinical_medical_necessity",
+      "note": "Because stair glides/stair lifts are excluded from HISA structural alteration grants, VA-enrolled veterans needing a stair lift must request an occupational/physical therapy evaluation and clinician prescription through local VA PSAS to determine whether equipment provision is authorized."
+    }
+  }
+}
